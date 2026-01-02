@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+    background: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    width: 425px;
+    padding: 35px 30px;
+    border-radius: 18px;
+    box-shadow: rgba(0, 0, 0, 0.3) 1px 8px 17px -4px;
+    text-align: center;
+}
+
+/* LOGO CENTRALIZADA */
+.logo img {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+.subtitle {
+    color: #444;
+    font-size: 15px;
+    margin: 15px 0 25px;
+}
+
+.subtitle span {
+    color: #039c5f;
+    font-weight: 700;
+    font-family: "Montserrat", sans-serif;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #2ebf85;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #f2f2f2;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+    width: 100%;
+    border: none;
+    background-color: #f2f2f2;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+}
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #3cb371;
+}
+
+.password-box {
+    position: relative;
+}
+
+.eye {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #2ebf85;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 600;
+}
+
+.login-btn:hover {
+    background: #039c5f;
+}
+
+.register,
+.forgot {
+    font-size: 14px;
+    margin-top: 12px;
+}
+.register a,
+.forgot a {
+    color: #039c5f;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    background: #2ebf85;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.back-link:hover {
+    background: #039c5f;
+}
+
+p,
+label,
+input,
+button {
+    font-family: "Montserrat", sans-serif;
+}
+label {
+    font-weight: bold;
+}
+
+.subtitle {
+    font-weight: 600;
+}
+
+.sucess-msg {
+    font-weight: 600;
+}

@@ -1,0 +1,74 @@
+/* MENU PRINCIPAL */
+.menu {
+    width: 100%;
+    background: #1b1b1b;
+    color: #fff;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+/* LOGO */
+.menu .logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* LINKS */
+.menu-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.menu-links li a:hover {
+    background: #3cb371;
+}
+
+/* PÁGINA ATIVA */
+.menu-links li.active a {
+    background: #3cb371;
+}
+
+/* BOTÃO MOBILE */
+.menu-btn {
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 780px) {
+    .menu-links {
+        position: absolute;
+        right: 0;
+        top: 70px;
+        background: #1b1b1b;
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        padding: 20px 0;
+        border-top: 1px solid #2b2b2b;
+    }
+
+    .menu-links.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}

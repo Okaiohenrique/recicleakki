@@ -1,0 +1,208 @@
+/* ===== SIDEBAR GLOBAL ===== */
+:root {
+    --sidebar-width: 260px;
+    --sidebar-bg: #2ebf85;
+    --sidebar-bg-dark: #25aa75;
+    --sidebar-text: #ffffff;
+    --sidebar-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+h2 {
+    font-family: "Noto Sans", sans-serif;
+}
+.sidebar {
+    width: var(--sidebar-width);
+    background: linear-gradient(
+        180deg,
+        var(--sidebar-bg) 0%,
+        var(--sidebar-bg-dark) 100%
+    );
+    height: 100vh;
+    padding: 2rem 1.5rem;
+    color: var(--sidebar-text);
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: var(--sidebar-shadow);
+}
+
+/* LOGO CONSISTENTE */
+.sidebar .logo {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar .logo img {
+    width: 100px;
+    margin-bottom: 12px;
+    filter: brightness(0) invert(1);
+}
+
+.sidebar .logo h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--sidebar-text);
+    margin: 0;
+}
+
+/* MENU CONSISTENTE - SPANS SEMPRE VISÍVEIS */
+.sidebar .menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar .menu li {
+    margin: 0.6rem 0;
+}
+
+.sidebar .menu a {
+    color: var(--sidebar-text);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.9rem 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+/* ✅ SPANS SEMPRE VISÍVEIS */
+.sidebar .menu a span {
+    display: inline !important;
+    opacity: 1 !important;
+    color: inherit !important;
+    transition: all 0.3s ease;
+}
+
+.sidebar .menu a i {
+    width: 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.sidebar .menu a.active,
+.sidebar .menu a:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(5px);
+}
+
+.sidebar .menu a.active {
+    background: rgba(255, 255, 255, 0.2);
+    /*border-left: 4px solid var(--sidebar-text);*/
+}
+
+/* BADGE DE NOTIFICAÇÃO */
+.notification-badge {
+    background: #e63946;
+    color: white;
+    border-radius: 50%;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    min-width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* BOTÃO LOGOUT */
+.sidebar .menu a.logout {
+    background: #e63946;
+    color: white;
+    margin-top: 1rem;
+}
+
+.sidebar .menu a.logout:hover {
+    background: #c62828; /* Vermelho mais escuro */
+    transform: translateX(5px);
+}
+
+/* Garantir que logout nunca tenha estilo de active */
+.sidebar .menu a.logout.active {
+    background: #e63946 !important;
+    transform: none !important;
+}
+
+/* TOGGLE MOBILE */
+.menu-toggle {
+    display: none;
+    position: fixed;
+    left: 20px;
+    top: 20px;
+    font-size: 1.3rem;
+    background: var(--sidebar-bg);
+    padding: 12px 14px;
+    color: var(--sidebar-text);
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1100;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: var(--sidebar-bg-dark);
+    transform: scale(1.05);
+}
+
+/* ===== RESPONSIVIDADE CORRIGIDA ===== */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sidebar {
+        left: calc(-1 * var(--sidebar-width));
+        width: var(--sidebar-width);
+        transition: left 0.3s ease;
+    }
+
+    .sidebar.active {
+        left: 0;
+        box-shadow: 5px 0 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ✅ GARANTIR QUE OS SPANS FICAM VISÍVEIS NO MOBILE */
+    .sidebar.active .menu a span {
+        display: inline !important;
+        opacity: 1 !important;
+        color: var(--sidebar-text) !important;
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+    }
+
+    .container {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+}

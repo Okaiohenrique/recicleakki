@@ -1,0 +1,86 @@
+header {
+    width: 100%;
+    background-color: #2ebf85;
+}
+
+header .header-content {
+    width: 90vw;
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem 0;
+}
+
+header .header-content img {
+    width: 13rem;
+}
+
+header .header-content .side-nav {
+    display: none;
+}
+
+header .header-content ul {
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+}
+
+header .header-content ul li a {
+    font-family: "Noto Sans", sans-serif;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+header .header-content ul li a:hover {
+    text-decoration: underline;
+}
+
+header .header-content .menu-icon {
+    display: none;
+}
+
+header .header-content .close-icon {
+    display: none;
+}
+
+main {
+    width: 90vw;
+    max-width: 1440px;
+    margin: 1.5rem auto 1.5rem auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+main .title-ilustration {
+    width: 48rem;
+}
+
+main .recycle-ilustration {
+    width: 28rem;
+    margin-top: -7rem;
+}
+
+main button {
+    background-color: #2ebf85;
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 0.7rem 2.5rem;
+    border-radius: 0.8rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    cursor: pointer;
+    border: none;
+}
+
+main button:hover {
+    background-color: #25aa75;
+    transition: 0.5s;
+}
